@@ -1,6 +1,6 @@
 # PDFFull — Terms of Use & Privacy Policy
 
-[English](#en) · [Português](#pt) · [Español](#es) · [Español (Latinoamérica)](#es-419) · [Italiano](#it) · [Français](#fr) · [Deutsch](#de) · [日本語](#ja) · [中文](#zh) · [한국어](#ko)
+[English](#en) · [Português](#pt) · [Español (España)](#es) · [Italiano](#it) · [Français](#fr) · [Deutsch](#de) · [日本語](#ja) · [中文](#zh) · [한국어](#ko)
 
 ---
 
@@ -8,7 +8,7 @@
 
 ## English
 
-[Official website](index.html#en)
+[Official website](https://john-sw-elliott.github.io/PDFFull/#en)
 
 [Terms of Use](#en-terms) · [Privacy Policy](#en-privacy) · [How to delete your data](#en-deletion)
 
@@ -66,7 +66,7 @@ Forget remembered folders to remove their indexes. On Android, clear app data in
 
 ## Português
 
-[Página oficial](index.html#pt)
+[Página oficial](https://john-sw-elliott.github.io/PDFFull/#pt)
 
 [Termos de Uso](#pt-terms) · [Política de Privacidade](#pt-privacy) · [Como apagar os seus dados](#pt-deletion)
 
@@ -122,9 +122,9 @@ Esqueça as pastas lembradas para excluir seus índices. No Android, limpe os da
 
 <a id="es"></a>
 
-## Español
+## Español (España)
 
-[Página oficial](index.html#es)
+[Página oficial](https://john-sw-elliott.github.io/PDFFull/#es)
 
 [Términos de uso](#es-terms) · [Política de privacidad](#es-privacy) · [Cómo borrar tus datos](#es-deletion)
 
@@ -179,69 +179,11 @@ Olvida las carpetas recordadas para eliminar sus índices. En Android, borra los
 
 ---
 
-<a id="es-419"></a>
-
-## Español (Latinoamérica)
-
-[Página oficial](index.html#es-419)
-
-[Términos de uso](#es-419-terms) · [Política de privacidad](#es-419-privacy) · [Cómo borrar tus datos](#es-419-deletion)
-
-<a id="es-419-terms"></a>
-
-### Términos de uso
-
-*diciembre de 2026*
-
-#### 1. Uso y derechos
-
-PDFFull es una herramienta de documentos de uso local. Úsala legalmente y solo con documentos que estés autorizado a manejar. La aplicación y su propiedad intelectual están protegidas por la legislación aplicable; los avisos de licencias de terceros permanecen disponibles con la aplicación.
-
-#### 2. Limitaciones y derechos del consumidor
-
-Conserva copias de seguridad y comprueba los resultados antes de utilizarlos, especialmente con fines legales, fiscales o contractuales. La edición, conversión, eliminación de información sensible y verificación de firmas pueden presentar limitaciones. La aplicación se proporciona tal cual, sin excluir garantías, reparaciones ni responsabilidades obligatorias conforme a la legislación de consumo aplicable.
-
-#### 3. Cambios
-
-Los cambios sustanciales en los términos de la aplicación requieren una nueva aceptación. Se mantienen los derechos obligatorios del consumidor.
-
-<a id="es-419-privacy"></a>
-
-### Política de privacidad
-
-*diciembre de 2026*
-
-#### 1. Datos y finalidad
-
-PDFFull accede a los documentos y carpetas que seleccionas para realizar las operaciones solicitadas. Los datos locales pueden incluir preferencias, registros de aceptación, carpetas recordadas, registros de procesamiento, secuencias instaladas y contenido de documentos que permite búsquedas. Los certificados y contraseñas de firma se utilizan en memoria durante la firma.
-
-#### 2. Recopilación y uso compartido
-
-La aplicación no tiene cuenta, servidor ni acceso a la red. No recopila datos personales para el desarrollador, no envía telemetría, no muestra publicidad, no utiliza identificadores publicitarios ni envía informes automáticos de fallos. Los documentos se procesan localmente. Guardar, compartir, imprimir o abrir enlaces externos por iniciativa propia puede involucrar otras aplicaciones o proveedores sujetos a sus propias políticas.
-
-#### 3. Acceso, seguridad y conservación
-
-En Android se utilizan los servicios de selección de archivos y cámara del sistema sin solicitar permisos de almacenamiento o cámara. En ordenadores, el acceso depende del sistema operativo y la cuenta del usuario. Pueden utilizarse copias temporales durante el procesamiento, que se eliminan según la operación; los ajustes e índices locales permanecen hasta su eliminación. PDFFull no realiza copias de seguridad. Protege tu dispositivo y los archivos exportados.
-
-#### 4. Derechos y contacto
-
-Puedes gestionar o eliminar los datos locales según las instrucciones siguientes y contactar al desarrollador sobre los derechos de privacidad aplicables. Los cambios de esta política se publican en esta página.
-
-<a id="es-419-deletion"></a>
-
-### Cómo borrar tus datos
-
-Olvida las carpetas recordadas para eliminar sus índices. En Android, borra los datos de la aplicación en los ajustes del sistema o desinstálala. En Windows y Linux, la desinstalación no elimina todos los datos locales; cierra la aplicación y elimina sus carpetas locales de datos y caché. Los documentos guardados fuera de la aplicación deben eliminarse por separado.
-
-**Marcelo Rodrigo Alexandre — PDFFull** · [ongsuporteunionmundial@gmail.com](mailto:ongsuporteunionmundial@gmail.com)
-
----
-
 <a id="it"></a>
 
 ## Italiano
 
-[Sito ufficiale](index.html#it)
+[Sito ufficiale](https://john-sw-elliott.github.io/PDFFull/#it)
 
 [Termini di utilizzo](#it-terms) · [Informativa sulla privacy](#it-privacy) · [Come eliminare i tuoi dati](#it-deletion)
 
@@ -299,7 +241,7 @@ Dimentica le cartelle memorizzate per eliminarne gli indici. Su Android cancella
 
 ## Français
 
-[Site officiel](index.html#fr)
+[Site officiel](https://john-sw-elliott.github.io/PDFFull/#fr)
 
 [Conditions d’utilisation](#fr-terms) · [Politique de confidentialité](#fr-privacy) · [Comment supprimer vos données](#fr-deletion)
 
@@ -357,7 +299,7 @@ Oubliez les dossiers mémorisés pour supprimer leurs index. Sur Android, efface
 
 ## Deutsch
 
-[Offizielle Website](index.html#de)
+[Offizielle Website](https://john-sw-elliott.github.io/PDFFull/#de)
 
 [Nutzungsbedingungen](#de-terms) · [Datenschutzerklärung](#de-privacy) · [So löschen Sie Ihre Daten](#de-deletion)
 
@@ -415,7 +357,7 @@ Entfernen Sie gemerkte Ordner, um deren Indizes zu löschen. Löschen Sie unter 
 
 ## 日本語
 
-[公式サイト](index.html#ja)
+[公式サイト](https://john-sw-elliott.github.io/PDFFull/#ja)
 
 [利用規約](#ja-terms) · [プライバシーポリシー](#ja-privacy) · [データの削除方法](#ja-deletion)
 
@@ -473,7 +415,7 @@ Androidではストレージやカメラの権限を要求せず、システム�
 
 ## 中文
 
-[官方网站](index.html#zh)
+[官方网站](https://john-sw-elliott.github.io/PDFFull/#zh)
 
 [使用条款](#zh-terms) · [隐私政策](#zh-privacy) · [如何删除您的数据](#zh-deletion)
 
@@ -531,7 +473,7 @@ Android 使用系统文件选择器和相机服务，不请求存储或相机权
 
 ## 한국어
 
-[공식 웹사이트](index.html#ko)
+[공식 웹사이트](https://john-sw-elliott.github.io/PDFFull/#ko)
 
 [이용약관](#ko-terms) · [개인정보 처리방침](#ko-privacy) · [데이터 삭제 방법](#ko-deletion)
 
